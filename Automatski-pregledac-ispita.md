@@ -1,4 +1,5 @@
-Detalji pregledanja Haskell kodova:
+# Detalji pregledanja Haskell zadataka
+
 - Haskell zadaci se pregledaju **isključivo automatski** putem testera.
 - Svaka Haskell funkcija se zasebno boduje u okviru izvornog fajla.
 - Zadatak koji se ne prevodi se ne evaluira (iako se neke funkcije zasebno prevode!) i nosi 0 poena.
@@ -7,6 +8,8 @@ Detalji pregledanja Haskell kodova:
 - To što određen broj test primera (pa čak i većina) prolazi **ne znači da ćete dobiti poene na zadatku** - ako padne deset testova težine 0.1, rezultat je 0 poena. Ovo pravilo, iako kontra-intuitivno na prvi pogled, sprečava netačne implementacije koje igrom slučaja prolaze za većinu zadatih test primera (uključujući specijalne i degenerisane slučajeve), ali ne prolaze značajne test primere. Videti pitanje **1** ispod.
 - Specijalni slučajevi obično imaju veoma malu težinu (recimo 0.01 ili 0.02), dok ozbiljniji test primeri koji testiraju osnovnu funkcionalnost imaju veću težinu (recimo 0.25).
 - Testovi se pokreću dvaput - jednom sa manjim brojem test primera koji testiraju samo osnovnu funkcionalnost (npr. 5 ili 6 testova). Ako na njima rezultat bude 0 poena (npr. zato što nije prošao eliminacioni test primer), nema smisla pokretati drugi krug testova. U drugom krugu se, uz testove iz prethodnog kruga, pokreću ostali testovi kojih ima dosta više i testiraju sve funkcionalnosti.
+
+---
 
 ## Često postavljena pitanja
 
