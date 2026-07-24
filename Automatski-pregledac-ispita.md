@@ -42,11 +42,11 @@ sortByAbsValue = sort
 Ovakva implementacija će slučajno proći veliki broj testova, na primer:
 
 ```haskell
-sortByAbsValue []         == []
-sortByAbsValue [1]        == [1]
-sortByAbsValue [1,2,3]    == [1,2,3]
-sortByAbsValue [0,1,2]    == [0,1,2]
-sortByAbsValue [1,1,2,2]  == [1,1,2,2]
+sortByAbsValue []         == []              -- specijalni slučajevi
+sortByAbsValue [1]        == [1]             -- degenerisani slučajevi
+sortByAbsValue [1,4,3]    == [1,3,4]         -- liste pozitivnih brojeva
+sortByAbsValue [10,1,2]   == [0,2,10]
+sortByAbsValue [1,1,2,2]  == [1,1,2,2]       -- liste već sortirane po zadatom kriterijumu
 ```
 
 Međutim, pada na značajnim test primerima:
