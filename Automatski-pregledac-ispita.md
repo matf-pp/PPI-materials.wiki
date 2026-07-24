@@ -45,18 +45,17 @@ Ovakva implementacija će slučajno proći veliki broj testova, na primer:
 sortByAbsValue []         == []              -- specijalni slučajevi
 sortByAbsValue [1]        == [1]             -- degenerisani slučajevi
 sortByAbsValue [1,4,3]    == [1,3,4]         -- liste pozitivnih brojeva
-sortByAbsValue [10,1,2]   == [0,2,10]
-sortByAbsValue [1,1,2,2]  == [1,1,2,2]       -- liste već sortirane po zadatom kriterijumu
+sortByAbsValue [-1,1,2]   == [-1,1,10]       -- liste već sortirane po zadatom kriterijumu
+sortByAbsValue [3,-1,2]   == [-1,2,3]        -- !!! slučajno je rezultat isti kao i za običan sort !!!
 ```
 
-Međutim, pada na značajnim test primerima:
+Međutim, pada na značajnim test primerima nalik na:
 
 ```haskell
 sortByAbsValue [-2,1]         == [1,-2]
-sortByAbsValue [3,-1,2]       == [-1,2,3]
 sortByAbsValue [-3,-1,2]      == [-1,2,-3]
 sortByAbsValue [2,-2,1,-1]    == [1,-1,2,-2]
 ```
 
-Recimo da ima barem deset ovakvih značajnih test primera i da svaki od njih ima težinu `0.1`. To znači da svaki od njih oduzima `0.1 × ukupan broj poena, pa će konačan rezultat biti 0 poena na zadatku, iako ostali test primero prolaze. 
+Recimo da ima barem deset takvih značajnih test primera i da svaki od njih ima težinu `0.1`. To znači da svaki od njih oduzima `0.1 × ukupan broj poena, pa će konačan rezultat biti 0 poena na zadatku, iako ostali test primero prolaze. 
 Na ovaj način se sprečava da delimično ispravne ili slučajno uspešne implementacije dobiju značajan broj poena za zadatak koji suštinski nije rešen.
