@@ -58,4 +58,5 @@ sortByAbsValue [-3,-1,2]      == [-1,2,-3]
 sortByAbsValue [2,-2,1,-1]    == [1,-1,2,-2]
 ```
 
-Ako svih deset ovakvih testova ima težinu `0.1`, svaki od njih oduzima `0.1 × ukupan broj poena`, pa će konačan rezultat biti 0 poena, iako je možda većina drugih test primera prošla. Na taj način se sprečava da delimično ispravne ili slučajno uspešne implementacije dobiju poene za zadatak koji suštinski nije rešen.
+Recimo da ima barem deset ovakvih značajnih test primera i da svaki od njih ima težinu `0.1`. To znači da svaki od njih oduzima `0.1 × ukupan broj poena, pa će konačan rezultat biti 0 poena na zadatku, iako ostali test primero prolaze. 
+Na ovaj način se sprečava da delimično ispravne ili slučajno uspešne implementacije dobiju značajan broj poena za zadatak koji suštinski nije rešen.
